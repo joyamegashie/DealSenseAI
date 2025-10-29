@@ -59,7 +59,7 @@ psutil==7.0.0
 redis==5.0.1
 
 # File Processing
-Pillow==10.1.0
+Pillow==10.3.0
 
 # Validation
 marshmallow==3.20.2
