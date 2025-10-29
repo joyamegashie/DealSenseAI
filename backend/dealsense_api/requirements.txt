@@ -19,7 +19,7 @@ bcrypt==4.1.2
 # HTTP and Web
 requests==2.32.4
 urllib3==2.5.0
-gunicorn==21.2.0
+gunicorn==22.0.0
 gevent==23.9.1
 
 # Data Processing
