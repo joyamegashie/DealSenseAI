@@ -685,7 +685,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ by the DealSense AI Team**
+**Built with ❤️ by Joy Amegashie**
 
-*Empowering investment professionals with AI-driven deal intelligence*
+*Built by Joy Amegashie — empowering investment professionals with AI-driven deal intelligence.*
 
